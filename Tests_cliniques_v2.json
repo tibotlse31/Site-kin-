@@ -2524,6 +2524,28 @@
       "usage": "seul",
       "clusters": [],
       "Illustration": "images/Slump_knee_bend.png"
+    },
+    {
+      "id": "test-de-porcellini",
+      "nom": "Test de Porcellini",
+      "zone": "Epaule (gléno-humérale)",
+      "pathologies": [
+        "Lésion du labrum postérieur (postéro-inférieur)\n\nInstabilité postérieure ou postéro-inférieure"
+      ],
+      "mise_en_oeuvre": "Patient assis ou debout, épaule à 90° de flexion, 10-15° d'adduction et en rotation interne maximale (pouce vers le bas), coude en extension. Le thérapeute stabilise la scapula d'une main.\n\nÉtape 1 : résistance vers le bas pendant que le patient tente d'élever le bras. Noter la douleur ou la faiblesse.\n\nÉtape 2 : même position et même résistance, avec en plus une pression postéro-antérieure sur la tête humérale (pouce sur la ligne articulaire postérieure) pour empêcher la subluxation postérieure.",
+      "interpretation": "Positif : la douleur ou la faiblesse de l'étape 1 diminue nettement ou disparaît à l'étape 2.",
+      "clinimetrie_texte": "Sb : 100 %\nSp : 99.3 %\nVPP : 92.6 %\nVPN : 100 %",
+      "clinimetrie": {
+        "se": 100.0,
+        "sp": 99.3,
+        "rv_plus": null,
+        "rv_moins": null
+      },
+      "remarques": "!! Étude d'origine réalisée par l'équipe de l'inventeur du test !!",
+      "reference": "Morey et al. (2016)\n\nhttps://pubmed.ncbi.nlm.nih.gov/27591779/",
+      "usage": "seul",
+      "clusters": [],
+      "Illustration": "images/Test_de_Porcellini.png"
     }
   ],
   "clusters": [
